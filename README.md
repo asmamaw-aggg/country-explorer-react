@@ -1,6 +1,6 @@
 # Country Explorer (React)
 
-**Live demo:** YOUR-VERCEL-LINK-HERE
+**Live demo:** https://country-explorer-react-alpha.vercel.app
 
 A responsive React app for browsing countries. Search by name, filter by region, and save favorites that persist between visits.
 
