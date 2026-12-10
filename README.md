@@ -1,16 +1,46 @@
-# React + Vite
+# Country Explorer (React)
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+**Live demo:** YOUR-VERCEL-LINK-HERE
 
-Currently, two official plugins are available:
+A responsive React app for browsing countries. Search by name, filter by region, and save favorites that persist between visits.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+![Country Explorer screenshot](screenshot.png)
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Browse about 250 countries in a responsive grid
+- Search by name, filter by region, show favorites only
+- Favorites saved in `localStorage`
+- Loading, error, and empty states
 
-## Expanding the Oxlint configuration
+## Built with
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+- React 19 and Vite
+- Custom hooks (`useCountries`, `useFavorites`) to separate logic from UI
+- CSS Grid and Flexbox
+
+## Project structure
+
+```
+src/
+  hooks/        data fetching and favorites logic
+  components/   Controls, CountryList, CountryCard
+  App.jsx       state and filtering
+```
+
+## Run locally
+
+```bash
+git clone https://github.com/asmamaw-aggg/country-explorer-react.git
+cd country-explorer-react
+npm install
+npm run dev
+```
+
+## Data source
+
+Country data comes from the open [mledoze/countries](https://github.com/mledoze/countries) dataset.
+
+## Notes
+
+This is a React rebuild of my [vanilla JavaScript version](https://github.com/asmamaw-aggg/country-explorer), made to compare manual DOM updates with React's state-driven rendering.
